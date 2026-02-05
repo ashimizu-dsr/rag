@@ -1,0 +1,4 @@
+
+docker build -t my-unstructured-api .
+
+docker run -p 8000:8000 --name insurance-parser my-unstructured-api
